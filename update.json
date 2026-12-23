@@ -1,0 +1,39 @@
+{
+  "version": "1.26.0",
+  "minShell": "1.25.1",
+  "notes": "Play online over any internet connection with just a room code, plus a friends list: add friends by code, see who is online, and invite them to your game.",
+  "game": {
+    "file": "hexbound-game.html",
+    "sha256": "06147c34e4f0988b78046e777393c33e3a9680bf5d5584947ef265b3aea058a6",
+    "size": 4132910
+  },
+  "win_setup": {
+    "file": "Hexbound-Legends-1.26.0-Windows-Setup.exe",
+    "sha256": "94eec52a480b7eafd372ea33720c18c1c4de813ddc6f2135b9e740ae9ceb2fdd",
+    "size": 83168335,
+    "parts": [
+      "Hexbound-Legends-1.26.0-Windows-Setup.exe.part01",
+      "Hexbound-Legends-1.26.0-Windows-Setup.exe.part02"
+    ]
+  },
+  "mac_arm64": {
+    "file": "Hexbound-Legends-1.26.0-AppleSilicon.pkg",
+    "sha256": "5db1a48fe00fc7fb102e14fadffbf9caf4d43a4603819948cf17de92a627f7ca",
+    "size": 104423248,
+    "parts": [
+      "Hexbound-Legends-1.26.0-AppleSilicon.pkg.part01",
+      "Hexbound-Legends-1.26.0-AppleSilicon.pkg.part02",
+      "Hexbound-Legends-1.26.0-AppleSilicon.pkg.part03"
+    ]
+  },
+  "mac_x64": {
+    "file": "Hexbound-Legends-1.26.0-Intel.pkg",
+    "sha256": "d698b222fe88dbdc6553598786b4bb3f39f97e8fbbb5d4c016d65bea503c7928",
+    "size": 108389229,
+    "parts": [
+      "Hexbound-Legends-1.26.0-Intel.pkg.part01",
+      "Hexbound-Legends-1.26.0-Intel.pkg.part02",
+      "Hexbound-Legends-1.26.0-Intel.pkg.part03"
+    ]
+  }
+}
